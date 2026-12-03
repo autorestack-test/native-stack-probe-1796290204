@@ -13,6 +13,6 @@ jobs:
   update-pr-stack:
     runs-on: ubuntu-latest
     steps:
-      - uses: scortexio/autorestack-action@e5bb6b77bfae742fdb21582797fdc37c59d6406e
+      - uses: scortexio/autorestack-action@22f683cd890f1606c5a268790d2348602658de8c
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
