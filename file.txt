@@ -23,7 +23,7 @@ Base line 22
 Base line 23
 Base line 24
 g1 change
-Base line 26
+g2 change
 Base line 27
 Base line 28
 Base line 29
